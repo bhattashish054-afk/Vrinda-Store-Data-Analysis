@@ -30,6 +30,7 @@ Vrinda Store wants to understand its customers and sales performance in 2022 to 
 - State-wise sales
 - Age-group and gender analysis
 - Sales-channel analysis
+- Product-category analysis
 
 ## Key Findings
 
