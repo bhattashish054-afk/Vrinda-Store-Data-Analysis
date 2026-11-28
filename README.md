@@ -42,7 +42,7 @@ Vrinda Store wants to understand its customers and sales performance in 2022 to 
 
 ## Project Files
 
-- `Vrinda Store Data Analysis.xlsx` — Excel workbook containing the analysis, summary tables, charts, and dashboards.
+- `Vrinda_Store_Annual_Sales_Analysis_2022.xlsx` — Excel workbook containing the analysis, summary tables, charts, and dashboards.
 
 
 ## Conclusion
